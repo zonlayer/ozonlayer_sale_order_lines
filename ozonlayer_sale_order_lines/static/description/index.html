@@ -1,0 +1,81 @@
+<section class="container py-5">
+    <div class="text-center">
+        <img src="logo.png" alt="Ozon Layer" class="img-fluid" width="260"/>
+        <h1 class="mt-4" style="color: #03312f; font-weight: 700;">Import and export sale order lines</h1>
+        <p class="lead mb-4" style="color: #4b5a58;">
+            Your customer sends a spreadsheet with fifty products. Load it into the quotation, check every row first, and send your offer.
+        </p>
+    </div>
+    <img src="02_preview.png" alt="Preview of the rows, with a product that was not found shown in red" class="img-fluid border rounded"/>
+</section>
+
+<section class="container py-4">
+    <h2 class="mb-4" style="color: #006c65; font-weight: 700;">What you can do</h2>
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <h4 style="color: #03312f;">Import from XLSX or CSV</h4>
+            <p>Products are found by internal reference, barcode or name. Sections, notes, units, prices and discounts can be imported too.</p>
+        </div>
+        <div class="col-md-6 mb-4">
+            <h4 style="color: #03312f;">Check before you import</h4>
+            <p>Each row is shown with the product it matches. Rows with a problem are in red with the reason, and you can skip them.</p>
+        </div>
+        <div class="col-md-6 mb-4">
+            <h4 style="color: #03312f;">Remember each customer's file</h4>
+            <p>Choose once what each column holds. The choice can be kept for that customer, or for all customers.</p>
+        </div>
+        <div class="col-md-6 mb-4">
+            <h4 style="color: #03312f;">Export to XLSX</h4>
+            <p>Download the lines of any order. The file can be imported into another quotation as it is.</p>
+        </div>
+    </div>
+</section>
+
+<section class="container py-4">
+    <h2 class="mb-4" style="color: #006c65; font-weight: 700;">How to import</h2>
+
+    <h4 style="color: #03312f;">1. Choose the file</h4>
+    <p>On a quotation, click <b>Import Lines</b>. For a first import, click <b>Download Template</b>: the file holds example lines to replace with yours, and a sheet that explains each column.</p>
+    <img src="00_file.png" alt="Import window with the file and the Download Template button" class="img-fluid border rounded mb-5"/>
+
+    <h4 style="color: #03312f;">2. Check the columns</h4>
+    <p>Usual titles such as Item code, Qty or Unit price are recognized. Change the ones that are not.</p>
+    <img src="01_columns.png" alt="Columns of the file and what each one holds" class="img-fluid border rounded mb-5"/>
+
+    <h4 style="color: #03312f;">3. Preview and import</h4>
+    <p>Correct the file or skip the rows in red, then click <b>Import</b>. The lines are added after the existing ones. Without a price in the file, the pricelist of the customer applies.</p>
+    <img src="03_imported.png" alt="Quotation with the imported lines" class="img-fluid border rounded mb-4"/>
+</section>
+
+<section class="container py-4">
+    <h2 class="mb-4" style="color: #006c65; font-weight: 700;">How to export</h2>
+    <p>Click <b>Export Lines</b> on a quotation or a sales order. Sections and notes are included; down payments are left out.</p>
+    <img src="04_export.png" alt="Export Lines button on a quotation" class="img-fluid border rounded mb-4"/>
+</section>
+
+<section class="container py-4">
+    <h2 class="mb-4" style="color: #006c65; font-weight: 700;">Set it up</h2>
+    <h4 style="color: #03312f;">Turn it on for the company</h4>
+    <p>In Sales &gt; Configuration &gt; Settings, under Quotations &amp; Orders, turn on <b>Import &amp; Export Order Lines</b>.</p>
+    <img src="05_setting.png" alt="Import and Export Order Lines setting" class="img-fluid border rounded mb-5"/>
+    <h4 style="color: #03312f;">Choose who can use it</h4>
+    <p>On the user form, under Sales, set <b>Import &amp; Export Order Lines</b> to Allowed. Sales administrators already have this right.</p>
+    <img src="06_access_right.png" alt="Access right on the user form" class="img-fluid border rounded mb-4"/>
+</section>
+
+<section class="container py-4">
+    <h2 class="mb-4" style="color: #006c65; font-weight: 700;">Good to know</h2>
+    <ul>
+        <li class="mb-2">Lines can be imported into quotations only, not into confirmed orders. Export works at any stage.</li>
+        <li class="mb-2">Products must already exist: the import does not create them.</li>
+        <li class="mb-2">Only the first sheet of the file is read.</li>
+        <li class="mb-2">An amount such as 1,234 is refused, because it can mean 1.234 or 1234. Write 1.234 or 1234.</li>
+        <li class="mb-2">Combo products must be added by hand.</li>
+        <li class="mb-2">The Sales app is the only app required.</li>
+    </ul>
+</section>
+
+<section class="container py-5 text-center">
+    <h2 style="color: #006c65; font-weight: 700;">Need help?</h2>
+    <p class="lead">Write to Ozon Layer at <a href="mailto:info@ozonlayer.com">info@ozonlayer.com</a></p>
+</section>
