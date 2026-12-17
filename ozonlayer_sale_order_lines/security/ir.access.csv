@@ -1,0 +1,12 @@
+id,name,model_id,group_id/id,operation,domain
+access_import_wizard,Order lines import: user,sale.order.line.import,group_import_export_lines,crud,
+access_import_wizard_own,Order lines import: only your own,sale.order.line.import,,crud,"[('create_uid', '=', user.id)]"
+access_import_wizard_column,Order lines import column: user,sale.order.line.import.column,group_import_export_lines,crud,
+access_import_wizard_column_own,Order lines import column: only your own,sale.order.line.import.column,,crud,"[('create_uid', '=', user.id)]"
+access_import_wizard_row,Order lines import row: user,sale.order.line.import.row,group_import_export_lines,crud,
+access_import_wizard_row_own,Order lines import row: only your own,sale.order.line.import.row,,crud,"[('create_uid', '=', user.id)]"
+access_import_mapping_user,Import mapping: user,sale.order.line.import.mapping,group_import_export_lines,cru,
+access_import_mapping_manager,Import mapping: manager,sale.order.line.import.mapping,sales_team.group_sale_manager,crud,
+access_import_mapping_company,Import mapping: multi-company,sale.order.line.import.mapping,,crud,"[('company_id', 'in', company_ids)]"
+access_import_mapping_column_user,Import mapping column: user,sale.order.line.import.mapping.column,group_import_export_lines,crud,
+access_import_mapping_column_company,Import mapping column: multi-company,sale.order.line.import.mapping.column,,crud,"[('mapping_id.company_id', 'in', company_ids)]"
