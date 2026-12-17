@@ -1,0 +1,21 @@
+{
+    "name": "Sale Lines Import Export",
+    "summary": "Import and export the lines of sale orders with a spreadsheet, with a template to download",
+    "version": "20.0.1.2.1",
+    "category": "Sales/Sales",
+    "author": "Ozon Layer",
+    "website": "https://ozonlayer.com",
+    "support": "info@ozonlayer.com",
+    "license": "LGPL-3",
+    "depends": ["sale", "base_import"],
+    "data": [
+        "security/res_groups.xml",
+        "security/ir.access.csv",
+        "views/import_mapping_views.xml",
+        "views/sale_order_views.xml",
+        "views/res_config_settings_views.xml",
+        "wizard/sale_order_line_import_views.xml",
+    ],
+    "images": ["static/description/main_screenshot.png"],
+    "installable": True,
+}
